@@ -9,7 +9,7 @@
 | native            | local | blastp | 2m48s   | 6s      |
 | native(1)         | dist  | blastp | ~250s   |         |
 | llvm15            | dist  | blastp | 1m14s   |         |
-| 24.04             | dist  | blastp | 1m45s   |         |
+| ubuntu24.04       | dist  | blastp | 1m45s   |         |
 |-------------------+-------+--------+---------+---------|
 | graviton (1core)  |       | blastp | 1m31s   |         |
 | graviton (48core) |       | blastp | 10s     |         |
