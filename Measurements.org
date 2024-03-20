@@ -14,4 +14,4 @@
 | graviton (1core)  |       | blastp | 1m31s   |         |
 | graviton (48core) |       | blastp | 10s     |         |
 |-------------------+-------+--------+---------+---------|
-| ookami            |       | blastp |         |         |
+| ookami            |       | blastp | 18s     |         |
