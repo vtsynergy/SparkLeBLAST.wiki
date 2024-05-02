@@ -10,6 +10,7 @@
 | fcc (1core?)      | dist  | blastp | ~250s(4m+) |         |
 | llvm15            | dist  | blastp | 1m14s      |         |
 | ubuntu24.04       | dist  | blastp | 1m45s      |         |
+| ritvik_bld        | dist  | blastp | 1m44s      |         |
 |-------------------+-------+--------+------------+---------|
 | graviton (1core)  |       | blastp | 1m31s      |         |
 | graviton (48core) |       | blastp | 10s        |         |
