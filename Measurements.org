@@ -15,5 +15,5 @@
 | graviton (1core)  |       | blastp | 1m31s      |             |
 | graviton (48core) |       | blastp | 10s        |             |
 |-------------------+-------+--------+------------+-------------|
-| ritvik_bld (F)    | memfs | blastp | 50s        | 1core:5m15  |
-| fx700 (ookami)    |       | blastp | 18s        | 1core:4m50s |
+| ritvik_bld:fx1000 | memfs | blastp | 50s        | 1core:5m15  |
+| ritvik_bld:fx700  |       | blastp | 18s        | 1core:4m50s |
