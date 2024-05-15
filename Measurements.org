@@ -11,9 +11,9 @@
 | llvm15            | dist  | blastp | 1m14s      |             |
 | ubuntu24.04       | dist  | blastp | 1m45s      |             |
 | ritvik_bld        | dist  | blastp | 1m44s      |             |
-| ritvik_bld        | memfs | blastp | 40-50s     | 1core:5m15  |
 |-------------------+-------+--------+------------+-------------|
 | graviton (1core)  |       | blastp | 1m31s      |             |
 | graviton (48core) |       | blastp | 10s        |             |
 |-------------------+-------+--------+------------+-------------|
+| ritvik_bld (F)    | memfs | blastp | 50s        | 1core:5m15  |
 | fx700 (ookami)    |       | blastp | 18s        | 1core:4m50s |
