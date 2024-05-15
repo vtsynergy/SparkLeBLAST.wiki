@@ -15,9 +15,18 @@
 | graviton (1core)  |       | blastp | 1m31s      |             |
 | graviton (48core) |       | blastp | 10s        |             |
 |-------------------+-------+--------+------------+-------------|
-| ritvik_bld:fx1000 | memfs | blastp | 48core:50s |             |
-| ritvik_bld:fx700  |       | blastp | 48core:18s |             |
-| ritvik_bld:fx1000 | memfs | blastp | 24core:57s |             |
-| ritvik_bld:fx700  |       | blastp | 24core:24s |             |
-| ritvik_bld:fx1000 | memfs | blastp | 1core:5m15 |             |
-| ritvik_bld:fx700  |       | blastp | 1core:4m50s |            |
+
+* Ritvik's binary
+
+On *fx1000* (Fugaku), the data files are in ~/dev/shm~ and the binary is ~/tmp/blastp~.
+On *fx1000* the ~elapse~ time of ~/bin/time~ is reported. *fx700* has no ~/bin/time~ so the ~bash~'s ~time~ command.
+
+| System | cores | time  |
+| fx1000 |    48 |   50s |
+| fx700  |    48 |   18s |
+| fx1000 |    36 |   51s |
+| fx700  |    36 |   20s |
+| fx1000 |    24 |   57s |
+| fx700  |    24 |   24s |
+| fx1000 |     1 | 5m15s |
+| fx700  |     1 | 4m50s |
